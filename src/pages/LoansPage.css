@@ -1,0 +1,41 @@
+/* Loans Page CSS */
+
+.loan-page {
+  padding: 20px;
+  background-color: #f8fafc;
+  min-height: 100vh;
+  color: #1c3352;
+}
+
+.loan-container {
+  max-width: 1200px;
+  margin: auto;
+}
+
+.loan-card {
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  color:#1e293b
+}
+
+.loan-card h1,
+.loan-card h2,
+.loan-card h3,
+.loan-card p,
+.loan-card span {
+  color: #1e293b;
+}
+
+
+.loan-card .amount {
+  color: #0f172a;
+  font-weight: 700;
+}
+
+
+
+.loan-card .text-muted {
+  color: #475569;
+}

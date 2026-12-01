@@ -123,7 +123,7 @@ a {
 
 .topbar {
   height: 72px;
-  background: #fff;
+  background: #860303;
   border-bottom: 1px solid var(--border);
   display: flex;
   align-items: center;
@@ -228,9 +228,9 @@ a {
   background:
     linear-gradient(
       90deg,
-      rgba(222, 243, 255, 0.97) 0%,
-      rgba(213, 240, 255, 0.9) 45%,
-      rgba(205, 236, 255, 0.55) 100%
+      rgba(63, 22, 200, 0.97) 0%,
+      rgba(82, 4, 160, 0.9) 45%,
+      rgba(2, 20, 31, 0.55) 100%
     );
   display: flex;
   align-items: center;
@@ -257,7 +257,7 @@ a {
 }
 
 .hero p {
-  color: #5e7188;
+  color: #05162a;
   line-height: 1.5;
   margin-bottom: 18px;
 }
@@ -1088,7 +1088,12 @@ body {
   padding: 0 28px;
   gap: 20px;
 }
-
+.hero-title {
+  color: #17365D;
+  font-size: 42px;
+  font-weight: 700;
+  opacity: 1;
+}
 /* Sidebar */
 .app-shell .sidebar {
   grid-column: 1;
